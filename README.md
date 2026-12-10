@@ -33,15 +33,15 @@ src/main/java/akhid/development
 ## Prerequisites
 
 - JDK 11 or newer
-- A running MinIO server, for example:
+- Docker (to run MinIO locally)
+
+Start MinIO and create the `bucket-dev` bucket:
 
 ```shell
-docker run -p 9002:9000 -p 9001:9001 \
-  -e MINIO_ROOT_USER=root -e MINIO_ROOT_PASSWORD=password \
-  minio/minio server /data --console-address ":9001"
+docker compose up -d
 ```
 
-Create a bucket named `bucket-dev` in the MinIO console (http://localhost:9001), or change `minio.bucket` below.
+The MinIO console is at http://localhost:9001 (user `root`, password `password`).
 
 ## Configuration
 
