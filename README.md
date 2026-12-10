@@ -98,4 +98,4 @@ Run the JVM build with `java -jar target/quarkus-app/quarkus-run.jar`.
 
 ## License
 
-MIT (add a `LICENSE` file if you want to publish under it).
+This project is licensed under the [MIT License](LICENSE).
