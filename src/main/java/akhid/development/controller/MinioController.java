@@ -3,7 +3,6 @@ package akhid.development.controller;
 import akhid.development.service.MinioService;
 import org.jboss.resteasy.annotations.providers.multipart.MultipartForm;
 import org.jboss.resteasy.plugins.providers.multipart.MultipartFormDataInput;
-import org.simpleframework.xml.Path;
 
 import javax.inject.Inject;
 import javax.validation.ValidationException;
@@ -14,6 +13,7 @@ import java.io.InputStream;
 import java.util.HashMap;
 import java.util.Map;
 
+@Path("/")
 public class MinioController {
 
     @Inject
