@@ -2,7 +2,7 @@
 
 Example REST API that uploads and lists files in an S3-compatible object store ([MinIO](https://min.io/)) using [Quarkus](https://quarkus.io/) and Java.
 
-![Java](https://img.shields.io/badge/Java-11+-orange) ![Quarkus](https://img.shields.io/badge/Quarkus-2.16-blue) ![MinIO](https://img.shields.io/badge/MinIO-S3-red)
+[![Build](https://github.com/akhidnukhlis/implement-minio-java-quarkus/actions/workflows/build.yml/badge.svg)](https://github.com/akhidnukhlis/implement-minio-java-quarkus/actions/workflows/build.yml) ![Java](https://img.shields.io/badge/Java-11+-orange) ![Quarkus](https://img.shields.io/badge/Quarkus-2.16-blue) ![MinIO](https://img.shields.io/badge/MinIO-S3-red)
 
 ## Features
 
